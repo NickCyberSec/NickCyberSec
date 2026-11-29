@@ -34,28 +34,21 @@
     <td width="38%" valign="top">
       <h3>🤝 Conecte-se</h3>
       <p>
-        <a href="https://github.com/NickCyberSec">
-          <img src="https://img.shields.io/badge/GITHUB-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-        </a>
-      </p>
-      <!-- Descomente quando tiver os links:
-      <p>
-        <a href="mailto:seu-email@exemplo.com">
-          <img src="https://img.shields.io/badge/EMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-        </a><br /><br />
-        <a href="https://www.linkedin.com/in/seu-linkedin/">
+        <a href="https://www.linkedin.com/in/nicolas-miguel-656557340/">
           <img src="https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
         </a><br /><br />
-        <a href="https://instagram.com/seu-instagram">
+        <a href="mailto:batistan169@gmail.com">
+          <img src="https://img.shields.io/badge/EMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+        </a><br /><br />
+        <a href="https://instagram.com/nickzxny_">
           <img src="https://img.shields.io/badge/INSTAGRAM-7C3AED?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
         </a>
       </p>
-      -->
     </td>
   </tr>
 </table>
 
-<h3>🔴 My Stack <sup>~</sup></h3>
+<h3>🟣 My Stack</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,js,html,css,git,github,vscode&theme=dark" alt="Stack" />
