@@ -6,7 +6,7 @@
   <tr>
     <td width="62%" valign="top">
       <h2>Nicolas Miguel</h2>
-      <p><b>Desenvolvedor de Software</b></p>
+      <p><b>Desenvolvedor de Software e Pentester</b></p>
       <p>Construindo coisas, conectando sistemas e às vezes quebrando produção. 💀</p>
       <p>
         <img src="https://img.shields.io/badge/BACKEND-E63946?style=for-the-badge&logoColor=white" alt="Backend" />
