@@ -8,6 +8,7 @@
       <h2>Nicolas Miguel</h2>
       <p><b>Desenvolvedor de Software e Pentester</b></p>
       <p>Construindo coisas, conectando sistemas e às vezes quebrando produção. 💀</p>
+      <p><sub>Quando não tem código na tela, tem pentest: labs, CTFs e recon — sempre no escopo autorizado. 🕵️</sub></p>
       <p>
         <img src="https://img.shields.io/badge/BACKEND-7C3AED?style=for-the-badge&logoColor=white" alt="Backend" />
         <img src="https://img.shields.io/badge/PHP-7C3AED?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
