@@ -51,7 +51,7 @@
 <h3>🟣 My Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,js,html,css,git,github,vscode&theme=dark" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,py,java,cpp,js,html,css,react,nodejs,mysql,docker,figma,windows&theme=dark" alt="Stack" />
 </p>
 
 <div align="center">
