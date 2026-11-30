@@ -16,7 +16,7 @@
       </p>
     </td>
     <td width="38%" valign="top" align="center">
-      <img src="https://github.com/NickCyberSec.png" width="200" alt="Nicolas Miguel" />
+      <img src="https://media1.tenor.com/m/67i3mnDO7hkAAAAC/hacking-guy-with-toy-laptor.gif" width="220" alt="Nicolas Miguel" />
     </td>
   </tr>
 </table>
